@@ -1,0 +1,31 @@
+Hello team, reach out to john.doe@gmail.com and jenny_92@yahoo.com for updates.  
+Also loop in mark-t@outlook.com.  
+
+Reminder: JOHN.DOE@gmail.com already submitted the draft.  
+Fake emails: not-an-email@@gmail, abc@, xyz@@hotmail.com  
+
+Contact support@company.com for help, or info@company.com.  
+info@company.com is also valid.  
+
+dev_team@aptech.org needs the logs, and sales-team@aptech.org the invoices.  
+support@company.com again.  
+
+For feedback: contact-us@company.com, Contact-Us@company.com  
+customer.service123@gmail.com is for customer inquiries.  
+
+Temporary: temp.user1@random.org, temp.user2@random.org, temp.user3@random.org  
+
+Miscellaneous: hello.world@webmail.net, test123@mydomain.com, example.user@domain.org  
+admin@mycompany.com, admin@mycompany.com (duplicate), helpdesk@service.org  
+
+HR contacts: hr@company.com, hr.team@company.com, recruitment@company.com  
+Manager: manager@company.com, assistant.manager@company.com  
+
+Random noise: !@#$%^&*, fake@@mail.com, ???@test.com  
+
+Project leads: project.lead@company.org, lead.dev@company.org, lead.qa@company.org  
+Interns: intern1@company.org, intern2@company.org, intern3@company.org, intern4@company.org  
+
+Misc: info123@domain.com, contact123@domain.com, sales123@domain.com, marketing123@domain.com  
+
+Urgent: urgent.contact@gmail.com, urgent.task@company.com  
